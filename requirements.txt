@@ -1,0 +1,11 @@
+streamlit
+langchain
+langgraph
+cohere
+langchain-community
+langchain-core
+langchain-cohere
+langchain-text-splitters
+faiss-cpu
+beautifulsoup4
+pydantic
